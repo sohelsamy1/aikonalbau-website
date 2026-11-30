@@ -95,7 +95,7 @@
   position: relative;
 }
 
-/* ওপরের দিকে একটি প্রিমিয়াম গোল্ডেন লাইন অ্যাকসেন্ট */
+/* ওপরের দিকে একটি প্রিমিয়াম গোল্ডেন লাইন অ্যাকসেন্ট */
 .ref-card-footer::before {
   content: '';
   position: absolute;
@@ -174,4 +174,48 @@
 /* Custom Golden Left Border for 6 Cards */
 .golden-left-border {
   border-left: 4px solid #C5A059 !important;
+}
+
+/* শুধু উপরের রো এবং নিচের রো-এর মাঝখানের গ্যাপ বাড়ানোর জন্য */
+.references-section .row.g-3 > [class*="col-"] {
+  --ref-row-gap: 8px; /* দুই সারির মাঝখানের দূরত্ব — প্রয়োজনমতো পরিবর্তন করুন */
+  margin-bottom: var(--ref-row-gap);
+}
+
+/* শুধু ৩ কলামের মাঝখানের (ডানে-বামে) গ্যাপ বাড়ানোর CSS */
+.references-section .row.g-3 {
+  --ref-col-gap: 20px; /* ১ম, ২য় ও ৩য় কলামের মাঝখানের দূরত্ব — প্রয়োজনমতো পরিবর্তন করুন */
+  column-gap: var(--ref-col-gap);
+  flex-wrap: wrap;
+}
+
+.references-section .row.g-3 > [class*="col-"] {
+  flex: 0 0 calc((100% - (var(--ref-col-gap) * 2)) / 3);
+  max-width: calc((100% - (var(--ref-col-gap) * 2)) / 3);
+}
+
+/* ─── সেকশন বাই সেকশন মার্জিন/গ্যাপ কন্ট্রোল ─── */
+
+/* ১. টপ হেডার সেকশন (.ref-header-box) */
+.references-section .ref-header-box {
+  --sec1-gap-top: 20px;
+  --sec1-gap-bottom: -20px;
+  margin-top: var(--sec1-gap-top) !important;
+  margin-bottom: var(--sec1-gap-bottom) !important;
+}
+
+/* ২. প্রজেক্ট গ্রিডের নিচে স্লাইডারের ওপরের প্রিমিয়াম সেকশন */
+.references-section > .container:nth-of-type(3) {
+  --sec3-gap-top: 60px;
+  --sec3-gap-bottom: 58px;
+  margin-top: var(--sec3-gap-top) !important;
+  margin-bottom: var(--sec3-gap-bottom) !important;
+}
+
+/* ৩. স্লাইডার সেকশন (.ref-slider-section) */
+.references-section .ref-slider-section {
+  --sec4-gap-top: 60px;
+  --sec4-gap-bottom: 20px;
+  margin-top: var(--sec4-gap-top) !important;
+  margin-bottom: var(--sec4-gap-bottom) !important;
 }

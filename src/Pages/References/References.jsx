@@ -88,11 +88,11 @@ const References = () => {
         </div>
       </div>
 
-      {/* ─── ২. মেইন প্রজেক্ট গ্রিড সেকশন ─── */}
+      {/* ─── ২. মেইন প্রজেক্ট গ্রিড সেকশন (উপরে ৩টি, নিচে ৩টি বক্স) ─── */}
       <div className="container mb-5">
         <div className="row g-3">
           {projects.map((project, index) => (
-            <div key={index} className="col-12 col-sm-6 col-md-4 col-lg-3">
+            <div key={index} className="col-12 col-sm-6 col-md-4">
               <div className="card h-100 border-0 shadow-sm overflow-hidden d-flex flex-column ref-card-item">
                 
                 <div className="ref-card-img-container">
