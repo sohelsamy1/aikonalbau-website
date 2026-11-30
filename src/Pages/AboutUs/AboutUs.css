@@ -50,3 +50,21 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* ─── AboutUs পেজের সেকশন বাই সেকশন মার্জিন/গ্যাপ কন্ট্রোল ─── */
+
+/* ১. টপ হিরো সেকশন (Über Uns নীল বক্স) */
+.container > section:first-of-type {
+  --about-sec1-gap-top: -3px;    /* হিরো সেকশনের ওপরে দূরত্ব — প্রয়োজনমতো পরিবর্তন করুন */
+  --about-sec1-gap-bottom: 60px;  /* হিরো সেকশন ও নিচের কনটেন্ট সেকশনের মাঝখানের দূরত্ব */
+  margin-top: var(--about-sec1-gap-top) !important;
+  margin-bottom: var(--about-sec1-gap-bottom) !important;
+}
+
+/* ২. কনটেন্ট সেকশন (.about-content - ইমেজ ও Tradition, Moderne & Handwerkskunst আর্টিকেল) */
+.container > section.about-content {
+  --about-sec2-gap-top: 60px;      /* এই সেকশনের ওপরে অতিরিক্ত দূরত্ব */
+  --about-sec2-gap-bottom: 30px;   /* এই সেকশনের নিচে দূরত্ব */
+  margin-top: var(--about-sec2-gap-top) !important;
+  margin-bottom: var(--about-sec2-gap-bottom) !important;
+}
