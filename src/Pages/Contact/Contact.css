@@ -8,7 +8,7 @@
   box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08) !important;
 }
 
-/* নতুন প্রিমিয়াম ইন্ট্রোডাকশন বক্সের হোভার ও স্টাইল */
+/* নতুন প্রিমিয়াম ইন্ট্রোডাকশন বক্সের হোভার ও স্টাইল */
 .premium-intro-box {
   transition: all 0.3s ease;
   background: linear-gradient(135deg, #fcfbfa 0%, #f7f4ed 100%) !important;
@@ -91,4 +91,45 @@
   border: 1px solid #eee !important;
   margin-top: -8px !important;
   margin-bottom: 33px !important;
+}
+
+/* ─── Contact পেজের সেকশন বাই সেকশন গ্যাপ (margin) ও প্যাডিং (padding) কন্ট্রোল ─── */
+
+/* ১. টপ ব্যানার সেকশন (KONTAKT নীল বক্স: ঠিকানা, ফোন, ইমেইল ও অফিস সময়) */
+.container section.contact-banner-section {
+  --cnt-sec1-gap-top: 0px;      /* সেকশনের বাইরের ওপরে গ্যাপ */
+  --cnt-sec1-gap-bottom: 40px;    /* ব্যানার ও ইন্ট্রো সেকশনের মাঝখানের গ্যাপ */
+  --cnt-sec1-pad-top: 0px;        /* সেকশনের ভেতরের উপরের প্যাডিং */
+  --cnt-sec1-pad-bottom: 0px;     /* সেকশনের ভেতরের নিচের প্যাডিং */
+
+  margin-top: var(--cnt-sec1-gap-top, -20px) !important;
+  margin-bottom: var(--cnt-sec1-gap-bottom, 40px) !important;
+  padding-top: var(--cnt-sec1-pad-top, 0px) !important;
+  padding-bottom: var(--cnt-sec1-pad-bottom, 0px) !important;
+}
+
+/* ২. ইন্ট্রোডাকশন সেকশন (IHR LOKALER EXPERTE — Wir verwirklichen Ihre Bauprojekte in Berlin) */
+.container section.contact-intro-section {
+  --cnt-sec2-gap-top: 0px;        /* ব্যানার ও ইন্ট্রো সেকশনের মাঝখানের অতিরিক্ত গ্যাপ */
+  --cnt-sec2-gap-bottom: 0px;     /* ইন্ট্রো সেকশন ও ফর্ম-ম্যাপের মাঝখানের গ্যাপ */
+  --cnt-sec2-pad-top: 20px;        /* ইন্ট্রো সেকশনের ভেতরের উপরের প্যাডিং */
+  --cnt-sec2-pad-bottom: 0px;     /* ইন্ট্রো সেকশনের ভেতরের নিচের প্যাডিং */
+
+  margin-top: var(--cnt-sec2-gap-top, 0px) !important;
+  margin-bottom: var(--cnt-sec2-gap-bottom, 0px) !important;
+  padding-top: var(--cnt-sec2-pad-top, 0px) !important;
+  padding-bottom: var(--cnt-sec2-pad-bottom, 0px) !important;
+}
+
+/* ৩. ফর্ম ও ম্যাপ সেকশন (ANGEBOT ANFORDERN ফর্ম ও ডান পাশের Google Map) */
+.container .contact-form-map-section {
+  --cnt-sec3-gap-top: 0px;        /* ইন্ট্রো সেকশন ও ফর্ম-ম্যাপের মাঝখানের অতিরিক্ত গ্যাপ */
+  --cnt-sec3-gap-bottom: 0px;     /* ফর্ম-ম্যাপ সেকশনের নিচের গ্যাপ */
+  --cnt-sec3-pad-top: 0px;        /* ফর্ম-ম্যাপ সেকশনের ভেতরের উপরের প্যাডিং */
+  --cnt-sec3-pad-bottom: 30px;     /* ফর্ম-ম্যাপ সেকশনের ভেতরের নিচের প্যাডিং */
+
+  margin-top: var(--cnt-sec3-gap-top, 0px) !important;
+  margin-bottom: var(--cnt-sec3-gap-bottom, 0px) !important;
+  padding-top: var(--cnt-sec3-pad-top, 0px) !important;
+  padding-bottom: var(--cnt-sec3-pad-bottom, 0px) !important;
 }

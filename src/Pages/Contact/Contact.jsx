@@ -84,7 +84,7 @@ const ContactPage = () => {
       </Helmet>
 
       {/* ব্যানার সেকশন */}
-      <section style={{ marginTop: '-20px', marginBottom: '40px' }}>
+      <section className="contact-banner-section" style={{ marginTop: '-20px', marginBottom: '40px' }}>
         <div className="custom-box-width"> 
           <div className="row g-0 text-white shadow-lg" style={{ backgroundColor: '#0b213a', borderRadius: '12px', overflow: 'hidden' }}>
             <div className="col-12 p-4 p-md-5">
@@ -133,7 +133,7 @@ const ContactPage = () => {
       </section>
 
       {/* প্রিমিয়াম রি-ডিজাইনড ইন্ট্রোডাকশন সেকশন */}
-     <section>
+      <section className="contact-intro-section">
         <div className="p-4 p-md-5 text-center shadow-sm rounded-4 custom-box-bg">
           <span className="text-uppercase fw-bold small d-block mb-2" style={{ color: '#C5A059', letterSpacing: '2px' }}>IHR LOKALER EXPERTE</span>
           <h2 className="fw-bold mb-3" style={{ color: '#0b213a', fontSize: '1.9rem' }}>Wir verwirklichen Ihre Bauprojekte in Berlin</h2>
@@ -145,7 +145,7 @@ const ContactPage = () => {
       </section>
 
       {/* ফর্ম ও ম্যাপ সেকশন */}
-      <div className="row g-4 align-items-stretch">
+      <div className="row g-4 align-items-stretch contact-form-map-section">
         
         {/* বাম পাশ: প্রিমিয়াম লুক কন্টাক্ট ফর্ম */}
         <div className="col-12 col-lg-7">
@@ -243,13 +243,13 @@ const ContactPage = () => {
         </div>
 
         {/* ডান পাশ: ম্যাপ সেকশন */}
-       <div className="col-12 col-lg-5">
+        <div className="col-12 col-lg-5">
           <div className="shadow overflow-hidden h-100" style={{ borderRadius: '16px', minHeight: '500px', border: '1px solid #edf2f7' }}>
             <iframe 
               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2435.539828456075!2d13.303254576571556!3d52.5843799720743!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47a85233e738c6bf%3A0x8534b3f815b3c375!2sBonifatiusstra%C3%9Fe%2024%2C%2013509%20Berlin!5e0!3m2!1sde!2sde!4v1680000000000!5m2!1sde!2sde" 
               width="100%" height="100%" style={{ border: 0, minHeight: '100%' }} allowFullScreen="" loading="lazy" title="Location Map">
             </iframe>
-           </div>
+          </div>
         </div>
 
       </div>    

@@ -6,7 +6,7 @@ import Footer from './components/Footer/Footer';
 import Services from './Pages/Services/Services';
 import AboutUs from './Pages/AboutUs/AboutUs';
 import References from './Pages/References/References'; 
-import Contact from './pages/Contact/Contact'; 
+import Contact from './Pages/Contact/Contact'; 
 import Accessibility from './Pages/Language/Accessibility';
 import EasyLanguage from './Pages/Language/EasyLanguage';
 import Signlanguage from './pages/Language/Signlanguage';
