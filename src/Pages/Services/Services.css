@@ -178,3 +178,60 @@
   color: #fff;
   transform: translateY(-2px);
 }
+
+/* ─── Services পেজের সেকশন বাই সেকশন মার্জিন/গ্যাপ ও প্যাডিং কন্ট্রোল ─── */
+
+/* ১. টপ ব্যানার সেকশন (LEISTUNGEN নীল ব্যানার) */
+section:has(> .container > .row > .col-12 .fw-bold) {
+  --srv-sec1-gap-top: 20px;     /* ব্যানার সেকশনের ওপরে দূরত্ব */
+  --srv-sec1-gap-bottom: 10px;  /* ব্যানার ও সার্ভিস গ্রিডের মাঝখানের দূরত্ব */
+  margin-top: var(--srv-sec1-gap-top) !important;
+  margin-bottom: var(--srv-sec1-gap-bottom) !important;
+}
+
+/* ২. মূল সার্ভিস কার্ড সেকশন (.services-grid-section - ALLE LEISTUNGEN IM ÜBERBLICK) */
+section.services-grid-section {
+  --srv-sec2-gap-top: 0px;       /* সেকশনের বাইরের ওপরে অতিরিক্ত দূরত্ব */
+  --srv-sec2-gap-bottom: 50px;   /* সেকশনের বাইরের নিচে দূরত্ব */
+  --srv-sec2-pad-top: 48px;      /* সেকশনের ভেতরের উপরের প্যাডিং */
+  --srv-sec2-pad-bottom: 60px;   /* সেকশনের ভেতরের নিচের প্যাডিং */
+
+  margin-top: var(--srv-sec2-gap-top, 0px) !important;
+  margin-bottom: var(--srv-sec2-gap-bottom, 50px) !important;
+  padding-top: var(--srv-sec2-pad-top, 48px) !important;
+  padding-bottom: var(--srv-sec2-pad-bottom, 48px) !important;
+}
+
+/* ৩. অতিরিক্ত সার্ভিস সেকশন (WEITERE KOMPETENZEN - বর্ডারসহ সেকশন মোটা করা) */
+section.border-top.border-bottom {
+  --srv-sec3-gap-top: 0px;       /* সেকশনের বাইরের ওপরে দূরত্ব */
+  --srv-sec3-gap-bottom: 0px;    /* সেকশনের বাইরের নিচে দূরত্ব */
+  --srv-sec3-pad-top: 55px;      /* উপরের দাগ থেকে হেডিংয়ের দূরত্ব (সেকশন মোটা করতে বাড়ান) */
+  --srv-sec3-pad-bottom: 65px;   /* নিচের কার্ড থেকে নিচের দাগের দূরত্ব (সেকশন মোটা করতে বাড়ান) */
+  margin-top: var(--srv-sec3-gap-top) !important;
+  margin-bottom: var(--srv-sec3-gap-bottom) !important;
+  padding-top: var(--srv-sec3-pad-top) !important;
+  padding-bottom: var(--srv-sec3-pad-bottom) !important;
+}
+
+
+/* ৪. কেন আমাদের বেছে নেবেন সেকশন (.why-us-section - বর্ডারসহ সেকশন মোটা করা) */
+section.why-us-section {
+  --srv-sec4-gap-top: 50px;      /* সেকশনের বাইরের ওপরে দূরত্ব */
+  --srv-sec4-gap-bottom: 0px;    /* সেকশনের বাইরের নিচে দূরত্ব */
+  --srv-sec4-pad-top: 55px;      /* উপরের দাগ থেকে লেখার দূরত্ব (সেকশন মোটা করতে বাড়ান) */
+  --srv-sec4-pad-bottom: 65px;   /* নিচের কার্ড থেকে নিচের দাগের দূরত্ব (সেকশন মোটা করতে বাড়ান) */
+
+  margin-top: var(--srv-sec4-gap-top, 50px) !important;
+  margin-bottom: var(--srv-sec4-gap-bottom, 0px) !important;
+  padding-top: var(--srv-sec4-pad-top, 85px) !important;
+  padding-bottom: var(--srv-sec4-pad-bottom, 85px) !important;
+}
+
+/* ৫. ব্রোশিওর সেকশন (.brochure-section - Informationsmaterial) */
+.brochure-section {
+  --srv-sec5-gap-top: 20px;     /* এই সেকশনের ওপরে দূরত্ব */
+  --srv-sec5-gap-bottom: 20px;  /* এই সেকশনের নিচে দূরত্ব */
+  margin-top: var(--srv-sec5-gap-top) !important;
+  margin-bottom: var(--srv-sec5-gap-bottom) !important;
+}

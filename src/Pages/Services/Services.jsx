@@ -70,7 +70,7 @@ function Service() {
         </div>
       </section>
 
-      {/* মূল ৩টি কার্ড সেকশন (col-lg-4 ব্যবহার করা হয়েছে যেন ৩টি কলামে সুন্দর ফিট হয়) */}
+      {/* মূল ৩টি কার্ড সেকশন (col-lg-4 ব্যবহার করা হয়েছে যেন ৩টি কলামে সুন্দর ফিট হয়) */}
       <section className="services-grid-section py-5">
         <div className="container">
           <div className="text-center mb-5">
@@ -110,7 +110,7 @@ function Service() {
         </div>
       </section>
 
-      {/* WEITERE KOMPETENZEN সেকশন (col-md-6 দিয়ে ২ কলামে সেন্টারড করা হয়েছে) */}
+      {/* WEITERE KOMPETENZEN সেকশন (col-md-6 দিয়ে ২ কলামে সেন্টারড করা হয়েছে) */}
       <section className="py-5 bg-white border-top border-bottom">
         <div className="container">
           <div className="text-center mb-5">
